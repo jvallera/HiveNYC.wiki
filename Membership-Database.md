@@ -30,7 +30,7 @@ Each project in this wiki shares this 'back-end,' where we track and manage memb
 
 	- **Listserv:** Raw data from list and archive is only available to Systems Admins, as advised by Ed Lim.
 
-	- **Slack:** Analytics dashboard is only available for paid accounts, which are free for nonprofits. However, we may switch to Mozilla-developed solution (see [Analytics](https://github.com/jvallera/HiveNYC/wiki/Analytics) wiki page).
+	- **Slack:** Analytics dashboard is only available for paid accounts, which are free for nonprofits. However, we may switch to Mozilla-developed solution (see [Analytics](https://github.com/jvallera/HiveNYC/wiki/Analytics-Dashboard) wiki page).
 
 	- **Meet-ups:** Eventbrite can 'export' user registration data via CSV, and Eventbrite app can be used to track check-ins. 
 
